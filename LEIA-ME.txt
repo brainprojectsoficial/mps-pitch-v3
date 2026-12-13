@@ -1,0 +1,33 @@
+MPS PITCH V3 — SITE
+
+Arquivos principais:
+- index.html: página inicial
+- placares.html: confrontos recentes e links das transmissões
+- atualizacoes.html: novidades e canais de transmissão
+- faq.html: perguntas frequentes
+- css/style.css: estilos do site
+- js/script.js: menu e interações
+- assets/: imagens e logos
+
+Para visualizar, abra index.html em um navegador.
+Para publicar, envie a pasta inteira mps_pitch_v3_site para a hospedagem, preservando a estrutura de pastas.
+
+A página de placares identifica as partidas recentes e aponta para as transmissões. Os resultados finais permanecem como “Placar não confirmado” quando não há informação verificável no título ou na listagem pública consultada. Consulte FONTES-E-OBSERVACOES.txt para os links e detalhes.
+
+
+Ajustes desta versão: escudos do Brasil e Flamengo com fundo branco removido; seção de partidas recentes da página inicial fixa em três cards, sem setas ou pontos de carrossel; informações centralizadas; cabeçalho em roxo escuro com marca reduzida; símbolo Roblox simplificado em branco.
+
+
+Alterações desta revisão (12/12/2026):
+- Atualizado o escudo da Seleção Brasileira com a imagem de maior resolução enviada pelo usuário.
+- Mantido o escudo do Flamengo disponível no material do projeto, com transparência/corte preservados.
+- Removida a imagem do avatar da área principal da página inicial; o conteúdo do hero foi centralizado e ampliado.
+- Removidos os ícones Roblox dos botões de jogar, centralizando seus textos.
+- Criada uma seção separada para a Copa Pitch V3, com acesso direto às transmissões de MatheusPlayer97.
+- Removido o bloco de lives da página Atualizações e incluído um convite para o Discord oficial.
+- Os confrontos específicos da Copa Pitch V3 aguardam confirmação individual nas transmissões; não foram inventados.
+
+
+Alteração de escudos solicitada (13/12/2026):
+- Substituídos os escudos do Flamengo, Newell’s Old Boys e Ypiranga pelas três imagens enviadas, preservando transparência e proporções.
+- Os escudos do Newell’s Old Boys e Ypiranga agora são carregados localmente pela pasta assets/.

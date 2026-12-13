@@ -1,0 +1,53 @@
+MPS PITCH V3 — FONTES E OBSERVAÇÕES DA ATUALIZAÇÃO
+
+1. PARTIDAS / VÍDEOS DO CANAL BOBBYTube GAMES
+Fonte de listagem pública: https://socialdiscovery.app/pt/youtube/channel/bobbytube-games
+Canal oficial: https://www.youtube.com/@bobbytubegames
+
+Vídeos identificados na listagem pública:
+- Palmeiras x Estudiantes — 27/11/2026
+  https://www.youtube.com/watch?v=hIjzg5r8dys
+- Atlético-MG x Boca Juniors — 20/11/2026
+  https://www.youtube.com/watch?v=1C117VpDqms
+- Brasil x Singapura — 17/11/2026
+  https://www.youtube.com/watch?v=yFNrjY6IuwY
+- Brasil x Japão — 10/11/2026
+  https://www.youtube.com/watch?v=MTIDOvyfNWw
+- Vasco x Palmeiras — 06/11/2026
+  https://www.youtube.com/watch?v=4gvPK0dXcm0
+- Flamengo x Grêmio — 03/11/2026
+  https://www.youtube.com/watch?v=dnBOh2NOMHM
+- Bayern de Munique x Borussia Dortmund — 30/10/2026
+  https://www.youtube.com/watch?v=8PhzlgPbIO4
+- Vasco x Flamengo — 28/10/2026
+  https://www.youtube.com/watch?v=gXgfASF8IE8
+
+PLACARES:
+Os títulos e as miniaturas das listagens consultadas identificam confrontos e datas, mas não apresentam os placares finais. Os vídeos do YouTube não puderam ser reproduzidos/verificados integralmente nesta atualização. Por esse motivo, os cards exibem “Placar não confirmado” e links diretos para cada transmissão, em vez de resultados estimados ou inventados.
+
+2. ESCUDOS
+Escudos de clubes utilizados por URL direta do Escudos FC:
+- Atlético Mineiro: https://escudosfc.com.br/images/atletico.png
+- Boca Juniors: https://escudosfc.com.br/images/bocc.png
+- Palmeiras: https://escudosfc.com.br/images/palmeiras.png
+- Vasco da Gama: https://escudosfc.com.br/images/vasco.png
+- Estudiantes: https://escudosfc.com.br/images/estudic.png
+Fonte: https://escudosfc.com.br/
+
+Para seleções nacionais, os cards usam as bandeiras correspondentes como identificadores visuais, não como escudos de federação.
+
+3. IDENTIDADE VISUAL
+- assets/mps-pitch-v3.svg: wordmark vetorial com “MPS” e “PITCH V3” na mesma família tipográfica, tamanho e estilo.
+- assets/roblox-mark.svg: símbolo vetorial do Roblox utilizado nos botões “Jogar Agora”.
+- assets/pitch-v3-logo.jpg: arquivo original mantido como referência/backup; não é mais usado nos cabeçalhos e rodapés.
+
+Observação: o SVG do wordmark usa a família Barlow Condensed, carregada pelo Google Fonts já utilizado no CSS. Caso o site seja aberto sem conexão, o navegador utilizará uma fonte de substituição.
+
+
+4. COPA PITCH V3 — CANAL MATHEUSPLAYER97
+Canal indicado: https://www.youtube.com/@matheusplayer97/streams
+A página de transmissões do YouTube não pôde ser aberta/listada de forma verificável nesta consulta. Por isso, não foram adicionados nomes de confrontos, datas, links individuais ou escudos presumidos. A seção da Copa mantém o acesso direto ao canal e está preparada para receber cards assim que as transmissões individuais forem confirmadas.
+
+5. DISCORD
+- assets/discord-logo.png: imagem do Discord fornecida pelo usuário e aplicada no destaque de entrada da comunidade na página Atualizações.
+\n\nATUALIZAÇÃO — PARTIDAS DA COPA PITCH V3\n- Foram adicionados os 21 confrontos informados pelo usuário, divididos em semifinais, quartas de final e fase de grupos.\n- Cada card aponta para o vídeo do YouTube informado para aquela partida.\n- Escudos consultados no Escudos FC: https://escudosfc.com.br/ (imagens hospedadas em https://escudosfc.com.br/images/).\n- Datas e placares não foram inventados nem adicionados, pois não constavam na lista fornecida.\n
